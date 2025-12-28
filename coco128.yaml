@@ -1,0 +1,25 @@
+# YOLOv5 🚀 by Ultralytics, GPL-3.0 license
+# COCO128 dataset https://www.kaggle.com/ultralytics/coco128 (first 128 images from COCO train2017) by Ultralytics
+# Example usage: python train.py --data coco128.yaml
+# parent
+# ├── yolov5
+# └── datasets
+#     └── coco128  ← downloads here (7 MB)
+
+
+# Train/val/test sets as 1) dir: path/to/imgs, 2) file: path/to/imgs.txt, or 3) list: [path/to/imgs1, path/to/imgs2, ..]
+# Train/val/test sets as 1) dir: path/to/imgs, 2) file: path/to/imgs.txt, or 3) list: [path/to/imgs1, path/to/imgs2, ..]
+path: /content/dataset  # dataset root dir
+train: /content/dataset/train/images # train images (relative to 'path') 1742289 images
+val: /content/dataset/valid/images # val images (relative to 'path') 80000 images
+test: /content/dataset/test/images (optional)
+
+# Classes
+nc: 1  # number of classes
+names: ['1']
+
+
+# Download script/URL (optional)
+download: https://ultralytics.com/assets/coco128.zip
+
+#https://www.analyticsvidhya.com/blog/2021/11/complete-guide-to-people-counting-and-tracking-end-to-end-deep-learning-project/
